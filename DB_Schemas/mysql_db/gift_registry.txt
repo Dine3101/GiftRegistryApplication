@@ -1,0 +1,16 @@
+
+
+DROP DATABASE IF EXISTS gift_registry;
+CREATE DATABASE gift_registry;
+
+USE gift_registry;
+
+DROP TABLE IF EXISTS user_login;
+CREATE TABLE user_login (
+    first_name VARCHAR(50),
+    last_name VARCHAR(50),
+    email_id VARCHAR(100) PRIMARY KEY,
+    role VARCHAR(50) NOT NULL DEFAULT 'ROLE_USER',
+    phonenumber VARCHAR(15),
+    password VARCHAR(255)
+);
